@@ -7,7 +7,7 @@
 ## 索引
 
 <!-- INDEX:START -->
-（暂无条目）
+- **2026-11-30** [LLM 三次拐点：12 个月内编码智能体的进化](2026-11-30-llm-inflection-points/zh.md) — 几周前，我在 AI Engineer Code Summit 做了一场主题演讲，核心观点是：过去 12 个月里，大语言模型（LLM）与编码智… — 原文：[Three LLM inflection points in twelve months](https://simonwillison.net/2026/Nov/24/llm-inflection-points/)（Simon Willison）
 <!-- INDEX:END -->
 
 ## 目录结构
